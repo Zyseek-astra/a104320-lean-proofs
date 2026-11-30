@@ -1,0 +1,13 @@
+.lake/
+build/
+*.olean
+*.ilean
+*.c
+*.exe
+*.dll
+*.so
+*.dylib
+lean-toolchain.local
+__pycache__/
+.DS_Store
+Thumbs.db

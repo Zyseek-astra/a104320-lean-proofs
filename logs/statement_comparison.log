@@ -1,0 +1,9 @@
+{
+  "conjecture_repo_norm": "∀ n : Nat, 15 < n → a n > 0",
+  "conjecture_attempt_norm": "∀ n : Nat, 15 < n → a n > 0",
+  "conjecture_match": true,
+  "def_a_repo_norm": "def a (n : Nat) : Nat := (digits3 (2 ^ n)).count 0",
+  "def_a_attempt_norm": "def a (n : Nat) : Nat := (digits3 (2 ^ n)).count 0",
+  "def_a_match_under_digits_mapping": true,
+  "note": "Mathlib comparator 不可用(未建 Mathlib)；此为归一化文本比对替代：ℕ→Nat、Nat.digits 3→digits3(同定义方程重实现)。语义等价复核留给人眼。"
+}

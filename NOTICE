@@ -1,0 +1,15 @@
+A104320 Lean Proofs
+Copyright 2026 The A104320 Lean Proofs Contributors
+
+This product includes software developed as AI-generated formalization work
+(proof files, logs, and reports), released under the Apache License, Version 2.0.
+
+This product includes a verbatim excerpt of the conjecture entry
+FormalConjectures/OEIS/104320.lean from google-deepmind/formal-conjectures
+(https://github.com/google-deepmind/formal-conjectures),
+commit d0fda0934a9d758a213534fe0c14936c4386f777,
+Copyright 2026 The Formal Conjectures Authors,
+licensed under the Apache License, Version 2.0.
+The excerpt is reproduced in reference/ with its original copyright header.
+
+This project is not affiliated with Google DeepMind or the Formal Conjectures authors.

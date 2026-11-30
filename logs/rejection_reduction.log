@@ -1,0 +1,10 @@
+/root/userdata/workspace/数学形式化验证/A104320_归约尝试.lean:18:56: error: Expected type must not contain free variables
+  List.count 0 (digits3 (2 ^ n % 3 ^ 20)) > 0
+
+Hint: Use the `+revert` option to automatically clean up and revert free variables
+/root/userdata/workspace/数学形式化验证/A104320_归约尝试.lean:19:2: error: Type mismatch
+  h
+has type
+  List.count 0 (digits3 (2 ^ n % 3 ^ 20)) > 0
+but is expected to have type
+  a n > 0
